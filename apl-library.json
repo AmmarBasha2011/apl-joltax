@@ -1,0 +1,20 @@
+{
+  "name": "joltax",
+  "package": "joltax",
+  "version": "1.0.0",
+  "title": "مكتبة joltax للغة APL",
+  "description": "مكتبة joltax للغة APL. كلمات عربية للغة APL تلف حزمة joltax.",
+  "entry": "joltax_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "joltax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "joltax"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-joltax"
+}
